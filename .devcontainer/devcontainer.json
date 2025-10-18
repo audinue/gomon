@@ -1,0 +1,8 @@
+{
+  "image": "audinue/go-dev",
+  "customizations": {
+    "vscode": {
+      "extensions": ["golang.Go"]
+    }
+  }
+}
